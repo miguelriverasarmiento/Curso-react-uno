@@ -1,0 +1,1 @@
+export * from "./Button/Button.tsx" // Se llama barril, regla de barriles para exportar varios componentes desde un solo archivo 
